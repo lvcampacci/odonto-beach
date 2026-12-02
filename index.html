@@ -1,0 +1,1127 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#087f91">
+<meta name="description" content="Odonto Beach - Clínica odontológica em Mogi das Cruzes. Seu sorriso merece atenção especial.">
+<title>Odonto Beach | Seu sorriso em boas mãos</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--blue:#087f91;
+--deep:#075565;
+--turquoise:#40b8b5;
+--light:#eaf8f7;
+--sand:#f3e8d4;
+--white:#fff;
+--dark:#142b31;
+--gray:#71858a;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+font-family:'DM Sans',sans-serif;
+color:var(--dark);
+background:#fff;
+overflow-x:hidden;
+}
+a{text-decoration:none;color:inherit}
+img{display:block;max-width:100%}
+.container{width:min(1160px,90%);margin:auto}
+
+.eyebrow{
+display:flex;
+align-items:center;
+gap:10px;
+color:var(--blue);
+font-size:11px;
+font-weight:800;
+letter-spacing:2.5px;
+text-transform:uppercase;
+}
+.eyebrow:before{
+content:"";
+width:27px;
+height:2px;
+background:var(--turquoise);
+}
+
+.btn{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+gap:12px;
+background:var(--blue);
+color:white;
+padding:16px 24px;
+border-radius:5px;
+font-size:12px;
+font-weight:800;
+letter-spacing:.5px;
+transition:.3s;
+}
+.btn:hover{
+background:var(--deep);
+transform:translateY(-3px);
+}
+.btn-outline{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+padding:15px 23px;
+border:1px solid #ffffffa0;
+color:white;
+border-radius:5px;
+font-size:12px;
+font-weight:700;
+transition:.3s;
+}
+.btn-outline:hover{
+background:white;
+color:var(--blue);
+}
+
+/* HEADER */
+
+.page-progress{position:fixed;top:0;left:0;width:100%;height:3px;background:#ffffff30;z-index:50}
+.page-progress span{display:block;width:100%;height:100%;background:var(--turquoise);transform:scaleX(0);transform-origin:left;animation:progressGrow 1.4s ease-out forwards}
+header{
+position:absolute;
+z-index:20;
+width:100%;
+top:0;
+border-bottom:1px solid #ffffff30;
+}
+.nav{
+height:88px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+}
+.logo{
+font-family:'Manrope',sans-serif;
+font-size:26px;
+font-weight:800;
+letter-spacing:-1px;
+color:white;
+}
+.logo span{color:#8be0d9}
+.logo small{
+display:block;
+font-size:9px;
+font-weight:600;
+letter-spacing:4px;
+}
+.menu{
+display:flex;
+align-items:center;
+gap:30px;
+}
+.menu a{
+font-size:12px;
+font-weight:600;
+color:white;
+transition:.3s;
+}
+.menu a:hover{color:#8be0d9}
+.menu .nav-button{
+background:white;
+color:var(--blue);
+padding:13px 19px;
+border-radius:4px;
+}
+
+/* HERO */
+
+.hero{
+min-height:740px;
+display:flex;
+align-items:center;
+position:relative;
+background:
+linear-gradient(90deg,rgba(3,39,47,.91) 0%,rgba(3,39,47,.72) 43%,rgba(3,39,47,.13) 100%),
+linear-gradient(0deg,rgba(3,39,47,.42),transparent 45%),
+url('https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=2200&q=90') center 38%/cover;
+}
+.hero:before,.hero:after{
+content:"";position:absolute;z-index:1;border:1px solid #b8fff044;border-radius:50%;pointer-events:none;
+}
+.hero:before{width:330px;height:330px;right:8%;top:23%;animation:floatRing 9s ease-in-out infinite}
+.hero:after{width:190px;height:190px;right:14%;top:34%;border-color:#ffffff55;animation:floatRing 7s ease-in-out infinite reverse}
+.hero-sparkle{position:absolute;z-index:2;right:17%;top:25%;width:84px;height:84px;display:grid;place-items:center;color:#fff;font-size:54px;opacity:.9;filter:drop-shadow(0 5px 18px #001e2a55);animation:sparkleDrift 5s ease-in-out infinite}
+.hero-sparkle:after{content:"";position:absolute;width:120px;height:120px;border:1px solid #ffffff70;border-radius:50%;animation:ringPulse 3.8s ease-out infinite}
+.hero-content{
+max-width:650px;
+padding-top:90px;
+position:relative;
+z-index:2;
+animation:enter 1s ease;
+}
+.hero .eyebrow{color:#a5eee6}
+.hero h1{
+font-family:'Manrope',sans-serif;
+font-size:clamp(47px,7vw,80px);
+line-height:1.04;
+letter-spacing:-4px;
+color:white;
+margin:27px 0;
+}
+.hero h1 span{color:#8be0d9}
+.hero p{
+max-width:470px;
+color:#e4eeee;
+font-size:15px;
+line-height:1.9;
+margin-bottom:32px;
+}
+.hero-actions{
+display:flex;
+flex-wrap:wrap;
+gap:14px;
+}
+.hero .btn{background:#8be0d9;color:#064650}
+.hero .btn:hover{background:white}
+.hero-bottom{
+position:absolute;
+right:5%;
+bottom:35px;
+color:white;
+font-size:10px;
+letter-spacing:3px;
+}
+
+/* INTRO */
+
+.intro{
+padding:95px 0;
+background:white;
+}
+.intro-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:80px;
+align-items:center;
+}
+.intro h2{
+font-family:'Manrope';
+font-size:clamp(35px,4vw,53px);
+line-height:1.14;
+letter-spacing:-2px;
+margin-top:22px;
+}
+.intro h2 span{color:var(--blue)}
+.intro-copy{
+font-size:14px;
+color:var(--gray);
+line-height:1.9;
+}
+.intro-copy strong{
+display:block;
+color:var(--dark);
+font-family:'Manrope';
+font-size:20px;
+margin-bottom:14px;
+}
+
+/* IMAGE SECTION */
+
+.visual-section{
+padding:30px 0 100px;
+}
+.visual-heading{
+display:flex;
+justify-content:space-between;
+align-items:end;
+gap:30px;
+margin-bottom:35px;
+}
+.visual-heading h2{
+font-family:'Manrope';
+font-size:clamp(32px,4vw,46px);
+letter-spacing:-2px;
+line-height:1.15;
+margin-top:16px;
+}
+.visual-heading h2 span{color:var(--blue)}
+.visual-heading p{
+max-width:300px;
+font-size:13px;
+line-height:1.8;
+color:var(--gray);
+}
+.visual-grid{
+display:grid;
+grid-template-columns:1.15fr .85fr;
+grid-template-rows:245px 245px;
+gap:15px;
+}
+.visual-card{
+position:relative;
+overflow:hidden;
+border-radius:9px;
+}
+.visual-card:first-child{grid-row:span 2}
+.visual-card img{
+width:100%;
+height:100%;
+object-fit:cover;
+transition:.8s;
+}
+.visual-card:hover img{transform:scale(1.06)}
+.visual-card img{filter:saturate(1.08) contrast(1.02)}
+.visual-card{box-shadow:0 12px 30px #063c4710}
+.visual-card{isolation:isolate}
+.visual-card:before{content:"✦";position:absolute;z-index:3;right:18px;top:16px;color:#fff;font-size:23px;text-shadow:0 2px 12px #003b46;animation:sparkleDrift 4s ease-in-out infinite}
+.visual-card:after{
+content:"";
+position:absolute;
+inset:45% 0 0;
+background:linear-gradient(transparent,#063c47b8);
+}
+.visual-caption{
+position:absolute;
+z-index:2;
+left:25px;
+bottom:23px;
+color:white;
+font-family:'Manrope';
+font-size:20px;
+font-weight:800;
+}
+
+/* SERVICES */
+
+.services{
+padding:100px 0;
+background:var(--light);
+}
+.section-heading{
+text-align:center;
+margin-bottom:48px;
+}
+.section-heading .eyebrow{justify-content:center}
+.section-heading h2{
+font-family:'Manrope';
+font-size:clamp(32px,4vw,48px);
+line-height:1.15;
+letter-spacing:-2px;
+margin:18px 0;
+}
+.section-heading h2 span{color:var(--blue)}
+.section-heading p{
+max-width:510px;
+margin:auto;
+color:var(--gray);
+font-size:14px;
+line-height:1.8;
+}
+.service-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:14px;
+}
+.service{
+background:white;
+padding:28px 23px;
+border:1px solid #dceeed;
+border-radius:8px;
+min-height:225px;
+transition:.35s;
+}
+.service:hover{
+transform:translateY(-7px);
+box-shadow:0 15px 35px #07556512;
+border-color:var(--turquoise);
+}
+.service-icon{
+width:45px;
+height:45px;
+display:grid;
+place-items:center;
+background:#e3f6f3;
+color:var(--blue);
+border-radius:50%;
+font-size:21px;
+animation:iconBob 3.5s ease-in-out infinite;
+}
+.service h3{
+font-family:'Manrope';
+font-size:17px;
+margin:23px 0 11px;
+}
+.service p{
+font-size:12px;
+line-height:1.8;
+color:var(--gray);
+}
+
+/* EXPERIENCE */
+
+.experience{
+display:grid;
+grid-template-columns:1fr 1fr;
+background:var(--deep);
+}
+.experience-image{
+min-height:530px;
+background:url('https://images.unsplash.com/photo-1633889979802-6d4e28c375c2?auto=format&fit=crop&w=1400&q=90') center 35%/cover;
+}
+.experience-copy{
+padding:75px clamp(30px,7vw,95px);
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+.experience-copy .eyebrow{color:#9be6de}
+.experience-copy h2{
+font-family:'Manrope';
+font-size:clamp(35px,4vw,51px);
+line-height:1.12;
+letter-spacing:-2px;
+color:white;
+margin:22px 0;
+}
+.experience-copy h2 span{color:#8be0d9}
+.experience-copy p{
+font-size:14px;
+color:#d1e5e5;
+line-height:1.9;
+max-width:430px;
+margin-bottom:28px;
+}
+.experience-copy .btn{
+align-self:flex-start;
+background:#8be0d9;
+color:#064650;
+}
+
+/* SMILE SECTION */
+
+.smile{
+padding:105px 0;
+}
+.smile-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:65px;
+align-items:center;
+}
+.smile-image{
+height:480px;
+position:relative;
+}
+.smile-image img{
+width:100%;
+height:100%;
+object-fit:cover;
+border-radius:8px;
+}
+.smile-image:before{content:"Sorria sem medo";position:absolute;z-index:2;right:-18px;bottom:24px;padding:14px 19px;border-radius:30px;background:#fff;color:var(--blue);font-size:12px;font-weight:800;box-shadow:0 12px 30px #063c4722;animation:badgeFloat 4s ease-in-out infinite}
+.smile-image:after{
+content:"";
+position:absolute;
+inset:14px -14px -14px 14px;
+border:2px solid #8edbd3;
+border-radius:8px;
+z-index:-1;
+}
+.smile-copy h2{
+font-family:'Manrope';
+font-size:clamp(36px,4vw,52px);
+line-height:1.13;
+letter-spacing:-2px;
+margin:20px 0;
+}
+.smile-copy h2 span{color:var(--blue)}
+.smile-copy p{
+font-size:14px;
+line-height:1.9;
+color:var(--gray);
+margin-bottom:25px;
+}
+.smile-points{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:16px;
+margin-bottom:28px;
+}
+.smile-point{
+border-left:2px solid var(--turquoise);
+padding:10px 14px;
+background:#f3fbfa;
+}
+.smile-point strong{
+display:block;
+font-family:'Manrope';
+font-size:15px;
+}
+.smile-point span{
+font-size:11px;
+color:var(--gray);
+line-height:1.6;
+}
+
+/* GALLERY */
+
+.gallery{
+padding:90px 0;
+background:#f3f8f7;
+}
+.gallery .section-heading{margin-bottom:38px}
+.gallery-photos{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:16px;
+}
+.gallery-photos img{
+width:100%;
+height:300px;
+object-fit:cover;
+border-radius:8px;
+transition:.5s;
+}
+.gallery-photos img:hover{transform:translateY(-5px)}
+.gallery-photos img{animation:photoFloat 6s ease-in-out infinite}
+.gallery-photos img:nth-child(2){animation-delay:1s}
+.gallery-photos img:nth-child(3){animation-delay:2s}
+.gallery-photos img{box-shadow:0 14px 34px #063c4715}
+.gallery-photos img:nth-child(2){border-radius:42px 8px 42px 8px}
+.gallery-photos img:nth-child(3){border-radius:8px 42px 8px 42px}
+
+/* DIFFERENTIAL */
+
+.differentials{
+padding:100px 0;
+}
+.diff-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:70px;
+align-items:center;
+}
+.diff-heading h2{
+font-family:'Manrope';
+font-size:clamp(36px,4vw,50px);
+line-height:1.15;
+letter-spacing:-2px;
+margin:20px 0;
+}
+.diff-heading h2 span{color:var(--blue)}
+.diff-heading p{
+font-size:14px;
+line-height:1.9;
+color:var(--gray);
+}
+.diff-list{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:28px;
+}
+.diff-item{
+border-top:1px solid #dce7e7;
+padding-top:18px;
+}
+.diff-item span{color:var(--blue);font-size:12px;font-weight:800}
+.diff-item h3{
+font-family:'Manrope';
+font-size:17px;
+margin:12px 0;
+}
+.diff-item p{
+font-size:12px;
+line-height:1.8;
+color:var(--gray);
+}
+
+/* CTA */
+
+.banner{
+padding:110px 20px;
+text-align:center;
+background:
+linear-gradient(#064c58d9,#064c58e8),
+url('https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1800&q=90') center 42%/cover;
+}
+.banner .eyebrow{justify-content:center;color:#a5eee6}
+.banner h2{
+font-family:'Manrope';
+font-size:clamp(36px,5vw,62px);
+line-height:1.12;
+letter-spacing:-2px;
+max-width:800px;
+margin:23px auto;
+color:white;
+}
+.banner h2 span{color:#8be0d9}
+.banner p{
+color:#e0eeee;
+font-size:14px;
+line-height:1.8;
+max-width:480px;
+margin:0 auto 30px;
+}
+.banner .btn{
+background:#8be0d9;
+color:#064650;
+}
+
+/* LOCATION / CONTACT */
+
+.contact{
+padding:90px 0;
+background:var(--light);
+}
+.contact-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:60px;
+align-items:center;
+}
+.contact h2{
+font-family:'Manrope';
+font-size:clamp(36px,4vw,49px);
+line-height:1.15;
+letter-spacing:-2px;
+margin:20px 0;
+}
+.contact h2 span{color:var(--blue)}
+.contact-copy p{
+color:var(--gray);
+line-height:1.9;
+font-size:14px;
+}
+.contact-box{
+padding:32px;
+background:white;
+border:1px solid #dceeed;
+border-radius:8px;
+}
+.contact-box h3{
+font-size:13px;
+letter-spacing:2px;
+color:var(--blue);
+margin-bottom:20px;
+}
+.contact-line{
+display:flex;
+justify-content:space-between;
+gap:10px;
+padding:17px 0;
+border-bottom:1px solid #e7eeee;
+font-size:13px;
+}
+.contact-line span{color:var(--gray)}
+.contact-box .btn{
+width:100%;
+margin-top:25px;
+}
+
+/* FOOTER */
+
+footer{
+padding:30px 0;
+background:#063c47;
+color:white;
+}
+.footer-content{
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:20px;
+}
+.footer-logo{
+font-family:'Manrope';
+font-size:23px;
+font-weight:800;
+letter-spacing:-1px;
+}
+.footer-logo span{color:#8be0d9}
+.footer-logo small{
+display:block;
+font-size:9px;
+letter-spacing:4px;
+}
+.footer-content p{
+text-align:right;
+color:#b6d0d2;
+font-size:11px;
+line-height:1.8;
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+position:fixed;
+right:22px;
+bottom:22px;
+width:58px;
+height:58px;
+border-radius:50%;
+background:#20bd67;
+display:grid;
+place-items:center;
+z-index:30;
+box-shadow:0 5px 25px #0003;
+transition:.3s;
+}
+.whatsapp:hover{transform:scale(1.1)}
+.whatsapp svg{width:29px;fill:white}
+
+/* ANIMAÇÕES */
+
+.reveal{
+opacity:0;
+transform:translateY(25px);
+transition:.8s ease;
+}
+.reveal.visible{
+opacity:1;
+transform:translateY(0);
+}
+@keyframes enter{
+from{opacity:0;transform:translateY(30px)}
+to{opacity:1;transform:translateY(0)}
+}
+@keyframes floatRing{0%,100%{transform:translateY(0) scale(1);opacity:.55}50%{transform:translateY(-18px) scale(1.04);opacity:1}}
+@keyframes photoFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes softPulse{0%,100%{box-shadow:0 0 0 0 #40b8b533}50%{box-shadow:0 0 0 12px #40b8b500}}
+.btn{animation:none}
+.btn:hover{box-shadow:0 10px 24px #07556528}
+
+
+
+/* ELEMENTOS ANIMADOS */
+.hero-bubble{position:absolute;z-index:1;border:1px solid #ffffff55;border-radius:50%;pointer-events:none;animation:bubbleRise 10s ease-in-out infinite}
+.bubble-one{width:24px;height:24px;right:36%;bottom:17%}
+.bubble-two{width:13px;height:13px;right:9%;bottom:23%;animation-delay:2.5s}
+@keyframes sparkleDrift{0%,100%{transform:translate3d(0,0,0) rotate(0deg)}50%{transform:translate3d(0,-16px,0) rotate(12deg)}}
+@keyframes ringPulse{0%{transform:scale(.72);opacity:.8}100%{transform:scale(1.5);opacity:0}}
+@keyframes bubbleRise{0%,100%{transform:translateY(0);opacity:.35}50%{transform:translateY(-42px);opacity:.9}}
+@keyframes badgeFloat{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-9px) rotate(1deg)}}
+@keyframes iconBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes progressGrow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.service:nth-child(2) .service-icon{animation-delay:.4s}
+.service:nth-child(3) .service-icon{animation-delay:.8s}
+.service:nth-child(4) .service-icon{animation-delay:1.2s}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+/* MOBILE */
+
+@media(max-width:850px){
+.menu{gap:15px}
+.menu a{font-size:11px}
+.service-grid{grid-template-columns:repeat(2,1fr)}
+.intro-grid,.smile-grid,.diff-grid,.contact-grid{gap:35px}
+}
+
+@media(max-width:600px){
+.nav{height:75px}
+.logo{font-size:22px}
+.menu a:not(.nav-button){display:none}
+.menu .nav-button{padding:12px;font-size:10px}
+
+.hero{
+min-height:690px;
+background-position:62% center;
+}
+.hero h1{letter-spacing:-2px}
+.hero p{font-size:14px}
+.hero-bottom{font-size:8px}
+.hero-sparkle{right:8%;top:18%;font-size:38px}.hero-sparkle:after{width:82px;height:82px}.hero-bubble{display:none}
+.smile-image:before{right:-8px;bottom:14px}
+
+.intro,.services,.smile,.differentials,.contact{padding:70px 0}
+.intro-grid,.smile-grid,.diff-grid,.contact-grid{
+grid-template-columns:1fr;
+gap:35px;
+}
+
+.visual-section{padding:25px 0 70px}
+.visual-heading{display:block}
+.visual-heading p{margin-top:18px}
+.visual-grid{
+grid-template-columns:1fr 1fr;
+grid-template-rows:230px 175px;
+gap:9px;
+}
+.visual-card:first-child{grid-row:span 2}
+.visual-caption{left:12px;bottom:14px;font-size:13px}
+
+.service-grid{grid-template-columns:1fr 1fr;gap:9px}
+.service{padding:20px 14px;min-height:215px}
+.service h3{font-size:15px}
+.service p{font-size:11px}
+
+.experience{grid-template-columns:1fr}
+.experience-image{min-height:290px}
+.experience-copy{padding:60px 7%}
+
+.smile-image{height:350px;margin-right:12px}
+.smile-points{gap:9px}
+.smile-point{padding:10px}
+
+.gallery{padding:70px 0}
+.gallery-photos{grid-template-columns:1fr 1fr;gap:9px}
+.gallery-photos img{height:190px}
+.gallery-photos img:last-child{display:none}
+
+.banner{padding:80px 20px}
+.contact-box{padding:23px 16px}
+.footer-content{flex-direction:column;text-align:center}
+.footer-content p{text-align:center}
+}
+</style>
+</head>
+
+<body>
+<div class="page-progress"><span></span></div>
+
+<header>
+<div class="container nav">
+<a href="#inicio" class="logo">
+ODONTO<span>BEACH</span>
+<small>CLÍNICA ODONTOLÓGICA</small>
+</a>
+
+<nav class="menu">
+<a href="#inicio">Início</a>
+<a href="#servicos">Tratamentos</a>
+<a href="#sobre">A clínica</a>
+<a href="#contato" class="nav-button">Agende sua avaliação ↗</a>
+</nav>
+</div>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero" id="inicio">
+<div class="hero-sparkle" aria-hidden="true">✧</div>
+<div class="hero-bubble bubble-one" aria-hidden="true"></div><div class="hero-bubble bubble-two" aria-hidden="true"></div>
+<div class="container">
+<div class="hero-content">
+<div class="eyebrow">SEU SORRISO É NOSSA INSPIRAÇÃO</div>
+
+<h1>Um sorriso bonito transforma <span>tudo.</span></h1>
+
+<p>
+Mais confiança, autoestima e bem-estar começam com um sorriso cuidado. Na Odonto Beach, seu sorriso merece atenção especial.
+</p>
+
+<div class="hero-actions">
+<a href="#contato" class="btn">AGENDE SUA AVALIAÇÃO ↗</a>
+<a href="#servicos" class="btn-outline">Conheça a clínica</a>
+</div>
+</div>
+</div>
+<div class="hero-bottom">ODONTO BEACH • MOGI DAS CRUZES</div>
+</section>
+
+<!-- INTRODUÇÃO -->
+
+<section class="intro" id="sobre">
+<div class="container intro-grid reveal">
+<div>
+<div class="eyebrow">BEM-VINDO À ODONTO BEACH</div>
+<h2>Mais motivos para sorrir. <span>Todos os dias.</span></h2>
+</div>
+
+<div class="intro-copy">
+<strong>Seu sorriso merece uma experiência especial.</strong>
+Acreditamos que cuidar da saúde bucal também é cuidar da autoestima e da qualidade de vida. Nossa proposta é oferecer um atendimento acolhedor, com atenção às necessidades de cada paciente.
+</div>
+</div>
+</section>
+
+<!-- FOTOS DE PESSOAS -->
+
+<section class="visual-section">
+<div class="container">
+<div class="visual-heading reveal">
+<div>
+<div class="eyebrow">SINTA A DIFERENÇA</div>
+<h2>Um sorriso abre portas.<br><span>Deixe o seu brilhar.</span></h2>
+</div>
+<p>Mais do que estética, um sorriso saudável faz parte de uma vida com mais confiança.</p>
+</div>
+
+<div class="visual-grid reveal">
+<div class="visual-card">
+<img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=2200&q=90" alt="Mulher sorrindo abertamente, com dentes brancos à mostra">
+<div class="visual-caption">Confiança para ser você.</div>
+</div>
+
+<div class="visual-card">
+<img src="https://images.unsplash.com/photo-1633889979802-6d4e28c375c2?auto=format&fit=crop&w=1400&q=90" alt="Homem sorrindo e mostrando os dentes">
+<div class="visual-caption">Sorrisos que inspiram.</div>
+</div>
+
+<div class="visual-card">
+<img src="https://images.unsplash.com/photo-1660160628977-3ad376b8b73b?auto=format&fit=crop&w=1400&q=90" alt="Mulher com sorriso aberto e dentes visíveis">
+<div class="visual-caption">Mais autoestima.</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- TRATAMENTOS -->
+
+<section class="services" id="servicos">
+<div class="container">
+
+<div class="section-heading reveal">
+<div class="eyebrow">NOSSOS TRATAMENTOS</div>
+<h2>Cuidado completo para <span>o seu sorriso.</span></h2>
+<p>Conheça algumas das áreas da odontologia que podem fazer parte do seu cuidado.</p>
+</div>
+
+<div class="service-grid">
+
+<article class="service reveal">
+<div class="service-icon">✦</div>
+<h3>Implantes Dentários</h3>
+<p>Alternativas para recuperar dentes perdidos e a função mastigatória.</p>
+</article>
+
+<article class="service reveal">
+<div class="service-icon">✧</div>
+<h3>Estética Dental</h3>
+<p>Procedimentos voltados à harmonia e à aparência do sorriso.</p>
+</article>
+
+<article class="service reveal">
+<div class="service-icon">◈</div>
+<h3>Clínica Geral</h3>
+<p>Prevenção, avaliações e tratamentos para a saúde bucal.</p>
+</article>
+
+<article class="service reveal">
+<div class="service-icon">♡</div>
+<h3>Ortodontia</h3>
+<p>Cuidados com o alinhamento dos dentes e a mordida.</p>
+</article>
+
+</div>
+</div>
+</section>
+
+<!-- EXPERIÊNCIA -->
+
+<section class="experience">
+<div class="experience-image"></div>
+
+<div class="experience-copy reveal">
+<div class="eyebrow">CUIDAR FAZ BEM</div>
+<h2>Seu sorriso merece um atendimento <span>especial.</span></h2>
+<p>
+Cada pessoa tem uma história e necessidades diferentes. Por isso, uma avaliação individualizada é o primeiro passo para entender os cuidados mais indicados para você.
+</p>
+<a href="#contato" class="btn">QUERO AGENDAR UMA AVALIAÇÃO ↗</a>
+</div>
+</section>
+
+<!-- SORRISO E AUTOESTIMA -->
+
+<section class="smile">
+<div class="container smile-grid reveal">
+
+<div class="smile-image">
+<img src="https://images.unsplash.com/photo-1660160628977-3ad376b8b73b?auto=format&fit=crop&w=1400&q=90" alt="Mulher sorrindo com dentes à mostra">
+</div>
+
+<div class="smile-copy">
+<div class="eyebrow">SEU SORRISO EM PRIMEIRO LUGAR</div>
+<h2>Não é só sobre dentes. É sobre <span>se sentir bem.</span></h2>
+<p>
+Um sorriso confiante acompanha momentos especiais, encontros, conquistas e novas experiências. Cuide de você e dê mais atenção à sua saúde bucal.
+</p>
+
+<div class="smile-points">
+<div class="smile-point">
+<strong>Autoestima</strong>
+<span>Mais confiança ao sorrir.</span>
+</div>
+<div class="smile-point">
+<strong>Saúde bucal</strong>
+<span>Prevenção e acompanhamento.</span>
+</div>
+<div class="smile-point">
+<strong>Bem-estar</strong>
+<span>Cuidado com sua qualidade de vida.</span>
+</div>
+<div class="smile-point">
+<strong>Atendimento</strong>
+<span>Atenção às suas necessidades.</span>
+</div>
+</div>
+
+<a href="#contato" class="btn">AGENDE SUA AVALIAÇÃO ↗</a>
+</div>
+
+</div>
+</section>
+
+<!-- GALERIA -->
+
+<section class="gallery">
+<div class="container">
+<div class="section-heading reveal">
+<div class="eyebrow">SORRISOS REAIS, MOMENTOS ESPECIAIS</div>
+<h2>O melhor acessório é <span>o seu sorriso.</span></h2>
+<p>Uma vida com mais motivos para sorrir começa com o cuidado de hoje.</p>
+</div>
+
+<div class="gallery-photos reveal">
+<img src="https://images.unsplash.com/photo-1660160628977-3ad376b8b73b?auto=format&fit=crop&w=1400&q=90" alt="Mulher com sorriso aberto e dentes brancos à mostra">
+<img src="https://images.unsplash.com/photo-1633889979802-6d4e28c375c2?auto=format&fit=crop&w=1400&q=90" alt="Homem sorrindo com alegria e dentes à mostra">
+<img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=2200&q=90" alt="Mulher sorrindo abertamente">
+</div>
+</div>
+</section>
+
+<!-- DIFERENCIAIS -->
+
+<section class="differentials">
+<div class="container diff-grid reveal">
+
+<div class="diff-heading">
+<div class="eyebrow">POR QUE ODONTO BEACH?</div>
+<h2>Um novo jeito de olhar para <span>seu sorriso.</span></h2>
+<p>
+Nosso objetivo é tornar o cuidado odontológico uma experiência mais próxima, acolhedora e alinhada às necessidades de cada paciente.
+</p>
+</div>
+
+<div class="diff-list">
+<div class="diff-item">
+<span>01</span>
+<h3>Acolhimento</h3>
+<p>Um atendimento com atenção e respeito a cada paciente.</p>
+</div>
+
+<div class="diff-item">
+<span>02</span>
+<h3>Personalização</h3>
+<p>Cuidados considerados a partir de cada avaliação.</p>
+</div>
+
+<div class="diff-item">
+<span>03</span>
+<h3>Bem-estar</h3>
+<p>Saúde bucal como parte da qualidade de vida.</p>
+</div>
+
+<div class="diff-item">
+<span>04</span>
+<h3>Confiança</h3>
+<p>Informações claras para acompanhar seu tratamento.</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- CTA -->
+
+<section class="banner">
+<div class="reveal">
+<div class="eyebrow">ODONTO BEACH • MOGI DAS CRUZES</div>
+<h2>Seu próximo motivo para sorrir <span>começa aqui.</span></h2>
+<p>Agende sua avaliação e descubra os cuidados mais indicados para o seu sorriso.</p>
+<a href="#contato" class="btn">QUERO AGENDAR ↗</a>
+</div>
+</section>
+
+<!-- CONTATO -->
+
+<section class="contact" id="contato">
+<div class="container contact-grid reveal">
+
+<div class="contact-copy">
+<div class="eyebrow">VAMOS CONVERSAR?</div>
+<h2>Estamos esperando por <span>seu sorriso.</span></h2>
+<p>
+Entre em contato com a Odonto Beach e consulte as opções de atendimento. Será um prazer receber você em nossa clínica.
+</p>
+</div>
+
+<div class="contact-box">
+<h3>ODONTO BEACH</h3>
+
+<div class="contact-line">
+<span>Localização</span>
+<strong>Mogi das Cruzes – SP</strong>
+</div>
+
+<div class="contact-line">
+<span>Atendimento</span>
+<strong>Agende sua avaliação</strong>
+</div>
+
+<a href="COLOQUE_AQUI_O_LINK_DO_WHATSAPP" class="btn">
+FALAR COM A CLÍNICA ↗
+</a>
+</div>
+
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="container footer-content">
+<div class="footer-logo">
+ODONTO<span>BEACH</span>
+<small>CLÍNICA ODONTOLÓGICA</small>
+</div>
+<p>© 2026 ODONTO BEACH<br>Mogi das Cruzes – SP</p>
+</div>
+</footer>
+
+<!-- WHATSAPP -->
+<a href="COLOQUE_AQUI_O_LINK_DO_WHATSAPP" class="whatsapp" aria-label="WhatsApp">
+<svg viewBox="0 0 32 32">
+<path d="M16 .8A15.1 15.1 0 0 0 3.1 23.7L1 31l7.5-2A15.2 15.2 0 1 0 16 .8zm0 27.5a12.3 12.3 0 0 1-6.3-1.7l-.5-.3-4.4 1.2 1.2-4.3-.3-.5A12.3 12.3 0 1 1 16 28.3zm6.8-9.2c-.4-.2-2.2-1.1-2.6-1.2-.4-.1-.6-.2-.9.2-.3.4-1 1.2-1.2 1.4-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3.1-2-1.1-1-1.8-2.2-2-2.6-.2-.4 0-.6.2-.8l.6-.7c.2-.2.3-.4.4-.7.1-.2 0-.5 0-.7l-1.2-2.8c-.3-.7-.6-.6-.9-.6h-.8c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.3 3.5 1.5 3.8c.2.3 2.6 4 6.2 5.5.9.4 1.6.7 2.1.8.9.3 1.7.3 2.3.2.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.6.2-1.8-.1-.1-.4-.2-.8-.4z"/>
+</svg>
+</a>
+
+<script>
+const observer = new IntersectionObserver(entries => {
+entries.forEach(entry => {
+if(entry.isIntersecting){
+entry.target.classList.add('visible');
+observer.unobserve(entry.target);
+}
+});
+},{threshold:0.12});
+
+document.querySelectorAll('.reveal').forEach((el,index)=>{
+el.style.transitionDelay = `${Math.min(index % 4, 3) * 90}ms`;
+observer.observe(el);
+});
+
+const progressBar = document.querySelector('.page-progress span');
+let ticking = false;
+window.addEventListener('scroll', () => {
+if (!ticking) {
+window.requestAnimationFrame(() => {
+const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+const amount = maxScroll > 0 ? window.scrollY / maxScroll : 0;
+progressBar.style.transform = `scaleX(${Math.min(1, Math.max(0, amount))})`;
+ticking = false;
+});
+ticking = true;
+}
+}, {passive:true});
+</script>
+
+</body>
+</html>
